@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://navratnashopingcenterkhachrod.github.io/navratna-shopping-mart/sitemap.xml

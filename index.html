@@ -46,12 +46,46 @@
 @media(max-width:760px){.family-hero>img{height:auto;max-height:520px;object-fit:contain}.welcome-inner{grid-template-columns:1fr;padding:42px 18px}.store-figure img{height:auto;max-height:500px;object-fit:contain}.photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.photo-card img{height:190px}.extra-contact{margin:0 15px 35px;grid-template-columns:1fr}.qr-card{min-width:unset;max-width:100%}}
 @media(max-width:480px){.photo-grid{grid-template-columns:1fr 1fr}.photo-card img{height:160px}.photo-card figcaption{font-size:11px;padding:10px;min-height:65px}.family-hero>img{height:auto;max-height:480px;object-fit:contain}.category-thumb{height:120px}}
 
+
+/* Premium visual refresh: clear branding, full product framing, no forced crops */
+.brand-monogram{display:grid;place-items:center;color:#f5d995;font: bold 34px Georgia,serif;letter-spacing:-2px;background:radial-gradient(circle at 35% 25%,#63414b,#171116 72%);box-shadow:0 0 0 3px #c69b5b22,0 5px 16px #21151a30}
+.brand{gap:13px}.brand small{letter-spacing:2px;font-size:9px}
+.hero-inner{padding-top:64px;padding-bottom:68px;gap:38px}
+.hero-art.family-hero{border-radius:220px 220px 8px 8px;padding:10px;min-height:0;display:flex;flex-direction:column;align-items:stretch}
+.family-hero>img{width:100%;height:auto;max-height:620px;object-fit:contain;object-position:center top;border-radius:210px 210px 4px 4px;background:#21171c}
+.family-hero-caption{position:static;margin-top:8px;background:#2b1b22;border:1px solid #c69b5b88}
+.store-figure{padding:12px}.store-figure img{display:block;width:100%;height:auto;max-height:680px;object-fit:contain;object-position:center;background:#f7f2ea}
+.photo-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
+.photo-card{display:flex;flex-direction:column;min-width:0}
+.photo-card img{width:100%;height:290px;object-fit:contain;object-position:center;background:#f8f4ed;padding:10px}
+.photo-card figcaption{flex:1;line-height:1.4}
+.category-thumb{height:190px;object-fit:contain;background:#f8f4ed;padding:8px}
+.bags-gallery .photo-card img,.wedding-gallery .photo-card img{height:360px;object-fit:contain;padding:12px;background:#f7f1e8}
+.wedding-gallery .photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.photo-note{max-width:850px}
+@media(max-width:760px){
+ .hero-inner{padding:48px 18px;gap:25px}
+ .family-hero>img{max-height:560px}
+ .photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .photo-card img{height:230px}
+ .bags-gallery .photo-card img,.wedding-gallery .photo-card img{height:280px}
+ .category-thumb{height:155px}
+}
+@media(max-width:480px){
+ .brand-monogram{width:44px;height:44px;font-size:29px}
+ .brand small{font-size:8px;letter-spacing:1.4px}
+ .photo-grid,.wedding-gallery .photo-grid{grid-template-columns:1fr}
+ .photo-card img{height:270px}
+ .bags-gallery .photo-card img,.wedding-gallery .photo-card img{height:320px}
+ .category-thumb{height:180px}
+}
+
 </style>
 </head>
 <body>
 <div class="announcement">श्री नवरत्न जनरल स्टोर • WEDDING • RAJPUTI PADLA • PACKAGING • BEAUTY • GIFTS • CROCKERY</div>
 <header class="nav"><div class="navin">
-<a class="brand" href="#home"><img class="brand-logo" src="assets/store-front.webp" alt="Navratna Shopping Mart logo" width="58" height="58"><span>SHRI NAVRATNA<small>SHOPPING MART</small></span></a>
+<a class="brand" href="#home"><span class="brand-logo brand-monogram" aria-label="Navratna logo">N</span><span>SHRI NAVRATNA<small>GENERAL STORE • KACHROD</small></span></a>
 <nav class="navlinks"><a href="#categories">Categories</a><a href="#wedding">Wedding</a><a href="#beauty">Beauty</a><a href="#devotional">Puja</a><a href="#contact">Contact</a></nav>
 </div></header>
 <main>
